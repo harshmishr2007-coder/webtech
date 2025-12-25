@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Web Page - Mobile First</title>
+
+    <style>
+        /* 🌐 GLOBAL STYLES (MOBILE FIRST APPROACH) */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f8f9fb;
+            color: #333;
+            line-height: 1.6;
+            padding: 1rem;
+        }
+
+        header {
+            background-color: #0078d7;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            border-radius: 10px;
+        }
+
+        nav {
+            margin: 1rem 0;
+            text-align: center;
+        }
+
+        nav a {
+            display: inline-block;
+            color: #0078d7;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            margin: 0.3rem;
+            border: 2px solid #0078d7;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #0078d7;
+            color: white;
+        }
+
+        main {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        article {
+            background-color: white;
+            padding: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        article h2 {
+            color: #0078d7;
+            margin-bottom: 0.5rem;
+        }
+
+        aside {
+            background-color: #eef6ff;
+            padding: 1rem;
+            border-radius: 8px;
+        }
+
+        footer {
+            background-color: #0078d7;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 1rem;
+            border-radius: 10px;
+        }
+
+        /* 📱 FLEXIBLE UNITS */
+        header,
+        footer {
+            font-size: 1.2rem;
+        }
+
+        article,
+        aside {
+            font-size: 1rem;
+        }
+
+        /* 💻 MEDIA QUERY: TABLET VIEW (min-width: 600px) */
+        @media (min-width: 600px) {
+            body {
+                padding: 2rem;
+            }
+
+            main {
+                flex-direction: row;
+            }
+
+            article {
+                flex: 3;
+            }
+
+            aside {
+                flex: 1;
+            }
+
+            nav a {
+                padding: 0.6rem 1.2rem;
+                font-size: 1rem;
+            }
+        }
+
+        /* 🖥 MEDIA QUERY: DESKTOP VIEW (min-width: 992px) */
+        @media (min-width: 992px) {
+            body {
+                max-width: 1200px;
+                margin: auto;
+            }
+
+            header {
+                font-size: 1.5rem;
+                padding: 2rem;
+            }
+
+            article,
+            aside {
+                padding: 2rem;
+                font-size: 1.1rem;
+            }
+
+            nav a {
+                font-size: 1.1rem;
+                margin: 0 0.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Rungta International Skills University</h1>
+        <p>Responsive Web Design Example</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Courses</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <main>
+        <article>
+            <h2>About Us</h2>
+            <p>RISU provides globally recognized technical education and skill-based learning opportunities to empower
+                students for future careers in technology and innovation.</p>
+        </article>
+
+        <aside>
+            <h3>Latest News</h3>
+            <ul>
+                <li>Admissions Open for 2025</li>
+                <li>Digital Awareness Week (25–30 Oct 2025)</li>
+                <li>Cybersecurity Workshop this November</li>
+            </ul>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Rungta International Skills University | Designed by Purshotam Choudhary</p>
+    </footer>
+
+</body>
+
+</html>

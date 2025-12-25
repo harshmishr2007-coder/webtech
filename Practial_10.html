@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Div and Span Layout Example</title>
+
+    <style>
+        /* 🌐 Page Styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f7fa;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Header Section */
+        .header {
+            background-color: #0078d7;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Navigation Bar */
+        .nav {
+            background-color: #333;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .nav span {
+            color: white;
+            padding: 10px 20px;
+            display: inline-block;
+            cursor: pointer;
+        }
+
+        .nav span:hover {
+            background-color: #0078d7;
+            border-radius: 5px;
+        }
+
+        /* Main Content Area */
+        .main {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        .content {
+            flex: 3;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .sidebar {
+            flex: 1;
+            background-color: #eef6ff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Highlighting words using span */
+        .highlight {
+            color: #0078d7;
+            font-weight: bold;
+        }
+
+        /* Footer Section */
+        .footer {
+            background-color: #0078d7;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        <h1>Rungta International Skills University</h1>
+        <p>Welcome to our <span class="highlight">official webpage</span></p>
+    </div>
+
+    <!-- Navigation using span -->
+    <div class="nav">
+        <span>Home</span>
+        <span>Courses</span>
+        <span>Admissions</span>
+        <span>Contact</span>
+    </div>
+
+    <!-- Main layout using div -->
+    <div class="main">
+        <div class="content">
+            <h2>About Our University</h2>
+            <p>
+                Rungta International Skills University (RISU) is dedicated to developing
+                <span class="highlight">future-ready professionals</span> through innovative learning
+                and skill-based education.
+            </p>
+            <p>
+                Our programs focus on <span class="highlight">Cybersecurity, AI, Cloud Computing,</span>
+                and other cutting-edge technologies.
+            </p>
+        </div>
+
+        <div class="sidebar">
+            <h3>Latest Updates</h3>
+            <ul>
+                <li>Digital Awareness Week (25–30 Oct 2025)</li>
+                <li>Admissions Open for 2025</li>
+                <li>Internship opportunities in tech companies</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>&copy; 2025 Rungta International Skills University | Designed by Purshotam Choudhary</p>
+    </div>
+
+</body>
+
+</html>

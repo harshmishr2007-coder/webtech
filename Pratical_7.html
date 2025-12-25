@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced CSS Box Model Example</title>
+
+    <style>
+        /* Page Background with Image */
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-image: url('https://images.unsplash.com/photo-1508780709619-79562169bc64');
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Container applying box model */
+        .container {
+            width: 70%;
+            background-color: rgba(255, 255, 255, 0.9);
+            margin: 50px auto;
+            padding: 30px;
+            border: 5px solid #0078d7;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Box model styling for sections */
+        .section {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 3px dashed #333;
+            background-color: #f2f7fa;
+        }
+
+        h1 {
+            text-align: center;
+            color: #0078d7;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        h2 {
+            color: #333;
+            border-bottom: 2px solid #0078d7;
+            padding-bottom: 5px;
+        }
+
+        p {
+            line-height: 1.6;
+            color: #555;
+            margin: 10px 0;
+        }
+
+        /* Add hover effect using box model */
+        .section:hover {
+            background-color: #e0f0ff;
+            border-style: solid;
+            transition: 0.3s;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Rungta International Skills University</h1>
+
+        <div class="section">
+            <h2>About Us</h2>
+            <p>RISU is dedicated to providing world-class education and developing future-ready skills. Our programs
+                focus on technology, innovation, and practical learning experiences.</p>
+        </div>
+
+        <div class="section">
+            <h2>Our Vision</h2>
+            <p>To create globally competitive professionals who are skilled in emerging technologies such as
+                Cybersecurity, Artificial Intelligence, and Cloud Computing.</p>
+        </div>
+
+        <div class="section">
+            <h2>Contact</h2>
+            <p>Email: info@risu.edu.in</p>
+            <p>Phone: +91-9876543210</p>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

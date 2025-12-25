@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Different CSS Selectors Example</title>
+
+    <style>
+        /* 🔹 Universal Selector — applies to all elements */
+        * {
+            font-family: Arial, sans-serif;
+            box-sizing: border-box;
+        }
+
+        /* 🔹 ID Selector — targets a single unique element */
+        #main-title {
+            text-align: center;
+            color: #0078d7;
+            background-color: #f0f8ff;
+            padding: 10px;
+            border: 2px solid #0078d7;
+            border-radius: 8px;
+        }
+
+        /* 🔹 Class Selector — can be reused for multiple elements */
+        .highlight {
+            background-color: #ffe4b5;
+            padding: 10px;
+            border-left: 5px solid #ffa500;
+        }
+
+        /* 🔹 Descendant Selector — styles elements inside another element */
+        section p {
+            color: #333;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* 🔹 Group Selector — applies same style to multiple tags */
+        h2,
+        h3 {
+            color: green;
+            text-decoration: underline;
+        }
+
+        /* Styling the container */
+        .container {
+            width: 70%;
+            margin: 30px auto;
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <!-- ID Selector -->
+        <h1 id="main-title">Rungta International Skills University</h1>
+
+        <!-- Class Selector -->
+        <p class="highlight">Welcome to RISU! This paragraph uses a <b>class selector</b> to highlight important
+            information.</p>
+
+        <!-- Descendant Selector -->
+        <section>
+            <h2>About Us</h2>
+            <p>Rungta International Skills University focuses on digital education and skill development for global
+                careers.</p>
+            <p>Our courses are designed to meet industry needs and future technology trends.</p>
+        </section>
+
+        <!-- Group Selector -->
+        <h3>Contact Information</h3>
+        <p>Email: info@risu.edu.in</p>
+        <p>Phone: +91 9876543210</p>
+    </div>
+
+</body>
+
+</html>

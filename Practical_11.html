@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Simple JavaScript Calculator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .calculator {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 300px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        input,
+        select,
+        button {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            font-size: 16px;
+        }
+
+        button {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #218838;
+        }
+
+        .result {
+            margin-top: 15px;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .error {
+            color: red;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="calculator">
+        <h2>Basic Calculator</h2>
+        <input type="number" id="num1" placeholder="Enter first number">
+        <input type="number" id="num2" placeholder="Enter second number">
+
+        <select id="operation">
+            <option value="">Select Operation</option>
+            <option value="add">Addition (+)</option>
+            <option value="subtract">Subtraction (-)</option>
+            <option value="multiply">Multiplication (×)</option>
+            <option value="divide">Division (÷)</option>
+        </select>
+
+        <button onclick="calculate()">Calculate</button>
+
+        <div id="message" class="error"></div>
+        <div id="result" class="result"></div>
+    </div>
+
+    <script>
+        function calculate() {
+            const num1 = document.getElementById("num1").value;
+            const num2 = document.getElementById("num2").value;
+            const operation = document.getElementById("operation").value;
+            const message = document.getElementById("message");
+            const result = document.getElementById("result");
+
+            message.textContent = "";
+            result.textContent = "";
+
+            if (num1 === "" || num2 === "") {
+                message.textContent = "Please enter both numbers.";
+                return;
+            }
+            if (operation === "") {
+                message.textContent = "Please select an operation.";
+                return;
+            }
+
+            const a = parseFloat(num1);
+            const b = parseFloat(num2);
+            let calcResult;
+
+            try {
+                switch (operation) {
+                    case "add":
+                        calcResult = a + b;
+                        break;
+                    case "subtract":
+                        calcResult = a - b;
+                        break;
+                    case "multiply":
+                        calcResult = a * b;
+                        break;
+                    case "divide":
+                        if (b === 0) {
+                            throw new Error("Division by zero is not allowed.");
+                        }
+                        calcResult = a / b;
+                        break;
+                    default:
+                        throw new Error("Invalid operation.");
+                }
+                result.textContent = `Result: ${calcResult}`;
+            } catch (err) {
+                message.textContent = err.message;
+            }
+        }
+    </script>
+
+</body>
+
+</html>

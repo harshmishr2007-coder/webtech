@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>DOM Manipulation Demo</title>
+    <style>
+        .box {
+            padding: 10px;
+            border: 2px solid black;
+            width: 300px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2 id="heading">Original Heading</h2>
+
+    <p class="text">This is original paragraph text.</p>
+
+    <div class="box" id="contentBox">
+        Old content inside the box.
+    </div>
+
+    <button onclick="changeContent()">Change Content</button>
+
+    <script>
+        function changeContent() {
+
+            // 1. Using getElementById()
+            let head = document.getElementById("heading");
+            head.innerHTML = "Heading changed using getElementById()";
+
+            // 2. Using querySelector() (selects first matching element)
+            let para = document.querySelector(".text");
+            para.innerHTML = "Paragraph updated using querySelector()";
+
+            // 3. Using innerHTML to update content
+            let box = document.getElementById("contentBox");
+            box.innerHTML = "<b>New content</b> added using <i>innerHTML</i>";
+        }
+    </script>
+
+</body>
+
+</html>

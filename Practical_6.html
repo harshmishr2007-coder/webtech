@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Inline, Internal & External CSS Example</title>
+    <link rel="stylesheet" href=practical_6.css">
+
+    <!-- Linking External CSS -->
+    <link rel="stylesheet" href="practical_6.css">
+
+    <!-- Internal CSS -->
+    <style>
+        h2 {
+            color: green;
+            text-align: center;
+            text-decoration: underline;
+        }
+
+        div {
+            background-color: white;
+            width: 60%;
+            margin: auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Internal CSS applied to h2 and div -->
+    <div>
+        <h2>About This Page</h2>
+        <p>This section shows how <b>internal CSS</b> styles are applied within the HTML file.</p>
+
+        <!-- Inline CSS example -->
+        <p style="color: red; font-weight: bold; text-align: center;">
+            This paragraph uses <u>inline CSS</u> styling!
+        </p>
+    </div>
+    <div id="new">
+        <p>this is the paragraph to show external css</p>
+        <h1>Rungta International Skills University</h1>
+       
+    </div>
+
+</body>
+
+</html>
